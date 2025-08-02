@@ -1,0 +1,78 @@
+/* Dice mat container */
+.dice-mat {
+    border: 4px solid #888;
+    border-radius: 1.5rem;
+    background: linear-gradient(135deg, #f5f5f5 70%, #e0e0e0 100%);
+    padding: 2rem 2.5rem;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.12);
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+    align-items: center;
+    min-width: 400px;
+}
+
+/* Dice styles */
+.dice {
+    width: 56px;
+    height: 56px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    font-weight: bold;
+    user-select: none;
+    box-shadow: 0 2px 8px #bbb;
+    transition:
+        box-shadow 0.2s,
+        transform 0.2s;
+}
+.dice.rolling {
+    box-shadow: 0 0 16px 2px #aaa;
+    transform: scale(1.1);
+}
+.dice.white {
+    background: #fff;
+    border: 3px solid #ccc;
+    color: #333;
+}
+.dice.red {
+    background: #e74c3c;
+    border: 3px solid #c0392b;
+    color: #fff;
+}
+.dice.yellow {
+    background: #f9e79f;
+    border: 3px solid #f7ca18;
+    color: #fff;
+}
+.dice.green {
+    background: #27ae60;
+    border: 3px solid #145a32;
+    color: #fff;
+}
+.dice.blue {
+    background: #3498db;
+    border: 3px solid #154360;
+    color: #fff;
+}
+
+/* Roll button styles */
+.dice-roll-btn {
+    margin-top: 1.5rem;
+    padding: 0.7rem 2.2rem;
+    font-size: 1.2rem;
+    border-radius: 0.7rem;
+    border: none;
+    background: #3498db;
+    color: #fff;
+    font-weight: bold;
+    box-shadow: 0 2px 8px #aaa;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+.dice-roll-btn:disabled {
+    background: #bbb;
+    cursor: not-allowed;
+}

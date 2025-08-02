@@ -1,0 +1,115 @@
+/* Divider between columns */
+.board-row-divider {
+    width: 2px;
+    background: #222;
+    margin: 0 2px;
+    border-radius: 2px;
+    height: 40px;
+    align-self: center;
+}
+
+/* Grand total row styling */
+.board-row-total {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+    align-items: center;
+}
+.board-row-total-label {
+    flex: 11;
+    text-align: right;
+    font-weight: bold;
+    color: #333;
+    font-size: 1.1em;
+    opacity: 0.7;
+}
+.board-row-total-value {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 5px solid #333;
+    outline: 1px solid black;
+    border-radius: 5px;
+    height: 40px;
+    width: 40px;
+    box-sizing: border-box;
+    background-color: #e0e0e0;
+    color: #222;
+    font-weight: bold;
+    font-size: 1.1em;
+}
+.board {
+    border: 10px solid orange;
+    border-radius: 20px;
+    padding: 10px;
+    max-width: 100%;
+}
+
+.board-row {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 5px;
+
+    .red {
+        background-color: red;
+        color: white;
+    }
+    .yellow {
+        background-color: yellow;
+        color: black;
+    }
+    .green {
+        background-color: green;
+        color: white;
+    }
+    .blue {
+        background-color: blue;
+        color: white;
+    }
+}
+
+.board-row-number {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 5px solid transparent;
+    outline: 1px solid black;
+    border-radius: 5px;
+    height: 40px;
+    width: 40px;
+    box-sizing: border-box;
+    transition:
+        border 0.2s,
+        filter 0.2s;
+}
+
+.board-row-count {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 5px solid #333;
+    outline: 1px solid black;
+    border-radius: 5px;
+    height: 40px;
+    width: 40px;
+    box-sizing: border-box;
+    background-color: #f5f5f5;
+    color: #222;
+    font-weight: bold;
+    font-size: 1.1em;
+}
+
+.board-row-number.green-border {
+    outline: 1px solid rgb(40, 200, 40);
+    border: 5px solid rgb(40, 200, 40);
+    box-shadow: 0 0 5px 2px #90ee9044;
+}
+
+.board-row-number.greyed {
+    background-color: grey;
+    color: black;
+    opacity: 0.7;
+}
